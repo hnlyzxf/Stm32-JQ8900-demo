@@ -1,0 +1,14 @@
+# Keil build outputs
+Objects/
+Listings/
+
+# Keil user/local files
+*.uvguix.*
+*.uvgui.*
+*.bak
+
+# Editor and OS files
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
